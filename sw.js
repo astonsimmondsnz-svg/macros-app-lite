@@ -1,7 +1,7 @@
 // Keeps a full copy of the app on the phone. Only this app's own files are stored.
 const APP = `macros ${registration.scope} `;
-const CACHE = APP + '3f72d0e04f24';
-const FILES = ['./', "./assets/esm-Ca9E5NFH.js","./assets/index-Bf_3IaSX.js","./assets/index-D88OLMhy.css","./assets/node.browser-CYPQWOJj.js","./assets/node.browser-CrZOtVzZ.js","./assets/sdk-CX1BDUpb.js","./assets/search.worker-BghAA3nY.js","./data/foods.json","./data/products.json","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable.svg","./icons/icon.svg","./icons/maskable-512.png","./index.html","./manifest.json"];
+const CACHE = APP + 'b132014fbbb0';
+const FILES = ['./', "./assets/esm-Ca9E5NFH.js","./assets/female-back-hqUpNfL-.webp","./assets/female-front-CMflUwQr.webp","./assets/index-D0CVqN-9.css","./assets/index-SNZ-uIUF.js","./assets/male-back-6T26EN2h.webp","./assets/male-front-0b0xhsRv.webp","./assets/node.browser-G1as43fr.js","./assets/node.browser-u11kWsnb.js","./assets/sdk-Cy3YnAF7.js","./assets/search.worker-wurHY9CS.js","./data/foods.json","./data/products.json","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable.svg","./icons/icon.svg","./icons/maskable-512.png","./index.html","./manifest.json"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.filter((f) => f !== './index.html'))).then(() => self.skipWaiting()));
 });
